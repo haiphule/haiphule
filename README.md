@@ -2,13 +2,14 @@
 
 Agentic engineer. I build the control layer between AI agents and production systems — context engineering, validation pipelines, and orchestration workflows that keep AI-generated code honest.
 
-I call this practice **[VibeOps](https://haiphule.dev)**: the operational discipline of shipping AI-assisted code with engineering rigor. Not vibe coding. Not hoping the output works. Spec it, direct it, verify it, ship it.
+I call this practice **VibeOps**: the operational discipline of shipping AI-assisted code with engineering rigor. Not vibe coding. Not hoping the output works. Spec it, direct it, verify it, ship it.
 
 ## What I Work On
 
-- **AI-native development workflows** — rules, hooks, MCP servers, and multi-agent review pipelines for coding agents
-- **Developer CLI tools** — terminal UIs and infrastructure tooling in Rust
-- **Cloud infrastructure** — Zero Trust networking, multi-environment access, Cloud SQL
+- **Platform engineering** — microservices, data pipelines, and infrastructure on Kubernetes and GCP
+- **Data systems** — Airflow orchestration, ClickHouse analytics, PostgreSQL, DBT transformations
+- **Rust CLI tools** — terminal UIs for Slack, databases, downloads, and cloud networking (Ratatui, tokio)
+- **AI-native workflows** — rules, hooks, MCP servers, and multi-agent review pipelines for coding agents
 
 ## Currently Building
 
@@ -16,4 +17,4 @@ I call this practice **[VibeOps](https://haiphule.dev)**: the operational discip
 
 ## Stack
 
-Rust · Python · Go · Ratatui · tokio · Claude Code · MCP
+Python · Rust · Go · TypeScript · FastAPI · Airflow · ClickHouse · PostgreSQL · Kubernetes · Terraform · GCP · Cloudflare
